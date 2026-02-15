@@ -96,3 +96,48 @@ flowchart LR
     H --> I{Recommendation Engine}
     I -->|Input Song| J[Output Top 5 Similar Songs]
     end
+```
+Project Structure
+Plaintext
+├── spotify_analysis.ipynb      # Main Jupyter Notebook (or .py script) containing all logic
+
+├── spotify dataset.csv         # Source data (ensure this is in root)
+
+├── requirements.txt            # Python dependencies
+
+└── README.md                   # Project documentation
+
+Installation & Usage
+1. Clone the Repository
+Bash
+git clone [https://github.com/your-username/spotify-genre-segmentation.git]([https://github.com/your-username/spotify-genre-segmentation.git](https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation.git))
+cd spotify-genre-segmentation
+2. Install Dependencies
+Bash
+pip install -r requirements.txt
+3. Run the Analysis
+If using the Python script:
+
+Bash
+python spotify_analysis.py
+4. Get Recommendations
+To use the recommendation function inside the script/notebook:
+
+Python
+# Example Usage
+rec = recommend_songs('Shape of You', df_final)
+print(rec)
+📊 Visualizations
+The script generates several key insights:
+
+Feature Distributions: Histograms showing the spread of Audio Features.
+
+Correlation Matrix: A heatmap displaying how features like Energy and Loudness are positively correlated, while Acousticness and Energy are negatively correlated.
+
+PCA Cluster Plot: A scatter plot visualizing how the K-Means algorithm has grouped the songs in 2D space.
+
+<div align="center">
+<p>
+Built with ❤️ using Python, Scikit-Learn, and Pandas
+</p>
+</div>
