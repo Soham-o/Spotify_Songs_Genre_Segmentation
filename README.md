@@ -99,6 +99,7 @@ flowchart LR
 ```
 Project Structure
 Plaintext
+
 ├── spotify_analysis.ipynb      # Main Jupyter Notebook (or .py script) containing all logic
 
 ├── spotify dataset.csv         # Source data (ensure this is in root)
